@@ -48,7 +48,11 @@
 				"outputs": [
 					{
 						"referenceName": "ADSParquet",
-						"type": "DatasetReference"
+						"type": "DatasetReference",
+						"parameters": {
+							"Container": "landing",
+							"Folder": "test"
+						}
 					}
 				]
 			}

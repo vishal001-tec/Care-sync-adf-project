@@ -1,0 +1,12 @@
+{
+	"name": "AzureSqlservice",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "AzureSqlDatabasecaresync",
+			"type": "LinkedServiceReference"
+		},
+		"annotations": [],
+		"type": "AzureSqlTable",
+		"schema": []
+	}
+}
